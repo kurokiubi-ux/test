@@ -1,0 +1,49 @@
+.spider1{border: 3px solid black;
+    border-radius: 10px;
+margin-right: 50px;
+margin-left: 20px;}
+.spider2{border: 3px solid black;
+    border-radius: 10px;
+margin-right: 50px;
+margin-left: 20px;
+;
+}
+p{text-align: left;
+display: inline-block;
+width: 80%;
+margin-left: 20px;}
+b{text-align: left;
+display: inline-block;
+width: 80%;
+margin-left: 20px;}
+h1{text-align: left;
+display: inline-block;
+width: 80%;
+margin-left: 20px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-style: italic;
+}
+h3{text-align: left;
+display: inline-block;
+width: 80%;
+margin-left: 20px;}
+.un_18{
+background-color: red !important;
+}
+.ov_18{
+    background-color: green !important;
+}
+.my_table{
+    border: 2px solid black;
+    border-collapse: collapse;
+    border-radius: 10px;
+    margin-left: 20px;
+    width: 25%;}
+#list{margin-left: 20px;}
+.my_table tr{background-color: purple;}
+.my_table tbody tr td{
+    border: 1px solid black;
+    text-align: center;
+    padding-left: 5px;}
+    .video{text-decoration: none;}
+body{background-color: antiquewhite;}

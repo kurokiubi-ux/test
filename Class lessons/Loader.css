@@ -1,0 +1,40 @@
+.loader_container{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.13);
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+flex-direction: column;
+gap: 60px;
+    align-items: center;
+}
+ 
+ 
+ 
+.loader1{
+    width: 50px;
+    height: 50px;
+    border: 2px solid #EC5E2A;
+    border-right-color: transparent;
+   
+    animation: loader_anim 1s   alternate-reverse infinite;
+}
+ 
+
+
+ 
+@keyframes loader_anim {
+    from{
+width: 0%;
+background-color: white;
+    }
+    to{
+width: 100%;
+background-color: black;
+    }
+}
+ 

@@ -1,0 +1,39 @@
+.login {width: 30%;
+margin-left: 20px;
+display: inline-block;
+}
+.login form div{display: inline-block;}
+#name{margin-left: 6px;}
+#surname{margin-left: 18px; }
+.navigation nav a img{text-align: center; width: 50px; height: 50px; border-radius: 50%;
+    display: inline-block; object-fit: cover;
+object-position:left;}
+button{color: white; background-color: black;border-radius: 10px;}
+header{background-color: rgb(7, 119, 29);
+border: 2px solid black;
+height: fit-content;
+border-radius: 10px; 
+}
+header section{display:inline-block;
+width: 50%;
+}
+ .navigation{text-align: right;
+display: inline-block;
+margin-left: 200px;}
+ul li{list-style-type: none;}
+h1{text-align: center;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;}
+body{font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;}
+main div div{width: 47%;
+height: 100%;
+display: inline;
+margin-left: 200px;
+object-fit: cover;
+object-position:center;
+align-items: center;}
+.text{margin-left: 20px;
+margin-right: 20px;
+display: inline-block;}
+.text b{display: inline-block;}
+footer h3{margin-left: 20px;}
+footer .map{margin-left: 30%;}
